@@ -306,13 +306,13 @@ const LANGS = [
   ["de","Deutsch","de","Rough"],
   ["es","Español","es","Rough"],
   ["fr","Français","fr","Rough"],
-  ["it","Italiano","it","Rough"],
+  ["it","Italiano","it","One reviewer"],
   ["nl","Nederlands","nl","Rough"],
   ["pl","Polski","pl","Rough"],
   ["pt-BR","Português","pt-BR","Rough"],
   ["sv","Svenska","sv","Rough"],
-  ["zh-CN","简体中文","zh-CN","Rough"],
-  ["zh-HK","繁體中文","zh-HK","Rough"]
+  ["zh-CN","简体中文","zh-CN","One reviewer"],
+  ["zh-HK","繁體中文","zh-HK","One reviewer"]
 ];
 
 // One flat dictionary per language. T.en holds the script's text here; the page text (every data-t)
@@ -404,7 +404,7 @@ function render(keep){
   $$("[data-num]").forEach(td => { td.textContent = Number(td.dataset.num).toLocaleString(locale(), { useGrouping: "always" }); });
   $$("[data-ex]").forEach(td => { const x = td.dataset.ex; td.textContent = s(x[0] === "c" ? "causes" : "charities")[x.slice(1)]; });
   document.documentElement.lang = lang;
-  $("#unreviewed").hidden = lang === "en";
+  $("#unreviewed").hidden = (LANGS.find(l => l[0] === lang) || [])[3] !== "Rough";
   $$("#langs button").forEach(b => b.classList.toggle("on", b.lang === lang));
   $("#statusRows").innerHTML = LANGS.map(([code, name, , st]) => `<tr><td lang="${code}">${name}</td><td>${s("status")[st]}</td></tr>`).join("");
   $("#pfLang").innerHTML = options(LANGS.map(([code, name]) => [code, name]), lang);
