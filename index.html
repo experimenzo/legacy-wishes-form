@@ -146,12 +146,12 @@
   <div class="card">
     <h2 data-t="s1">1. Your details</h2>
     <div class="two">
-      <div><label for="fn" data-t="fn">First name</label><input id="fn" type="text" autocomplete="off"></div>
-      <div><label for="ln" data-t="ln">Surname</label><input id="ln" type="text" autocomplete="off"></div>
+      <div><label for="fn" data-t="fn">First name</label><input id="fn" type="text" autocomplete="given-name"></div>
+      <div><label for="ln" data-t="ln">Surname</label><input id="ln" type="text" autocomplete="family-name"></div>
     </div>
-    <label for="em" data-t="em">Email address</label><input id="em" type="email" autocomplete="off">
+    <label for="em" data-t="em">Email address</label><input id="em" type="email" autocomplete="email">
     <p class="help" data-t="emHelp">We send a summary of your answers to this address. Use the same address if you fill in the form again.</p>
-    <label for="ph"><span data-t="ph">Phone number</span> <span class="opt" data-t="optional">(optional)</span></label><input id="ph" type="tel" autocomplete="off">
+    <label for="ph"><span data-t="ph">Phone number</span> <span class="opt" data-t="optional">(optional)</span></label><input id="ph" type="tel" autocomplete="tel">
     <label class="check"><input id="call" type="checkbox"> <span data-t="call">I'd like a call once a year, to review my wishes or talk about my will.</span></label>
   </div>
 
@@ -283,7 +283,7 @@
     <label for="pfFix" data-t="pfFix">What is wrong or feels off, and what should it say?</label>
     <textarea id="pfFix"></textarea>
     <label for="pfName"><span data-t="pfName">Your name</span> <span class="opt" data-t="optional">(optional)</span></label>
-    <input id="pfName" type="text" autocomplete="off">
+    <input id="pfName" type="text" autocomplete="name">
     <label class="check"><input id="pfCredit" type="checkbox"> <span data-t="pfCredit">You can credit me by name on this page.</span></label>
     <button class="btn" type="submit" data-t="pfSend">Send feedback</button>
     <p class="err" id="pfErr" hidden></p>
