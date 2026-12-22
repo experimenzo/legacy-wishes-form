@@ -14,7 +14,7 @@ English is the original. All other languages are rough, machine-assisted transla
 
 1. Fork this repo and open `index.html`.
 2. Search for your language's block, for example `T["it"] = {` for Italian. Each block is one long line of `"key": "text"` pairs.
-3. Change only the text after each colon. Keep the keys, the quote marks, and any `{org}`, `{contact}`, `{customise}`, `{n}` tokens and `<strong>`/`<p>` tags as they are.
+3. Change only the text after each colon. Keep the keys, the quote marks, and any `{org}`, `{contact}`, `{n}` tokens and `<strong>`/`<p>` tags as they are.
 4. Open the page in your browser, switch to your language, and check that it still loads.
 5. Open a pull request saying which language you changed and whether it is your first language.
 
